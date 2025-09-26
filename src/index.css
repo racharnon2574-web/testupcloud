@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+a.active {
+    font-weight: 800;
+    color: white;
+    background-color: black;
+    padding: 10px;
+    border-radius: 25px;
+}
